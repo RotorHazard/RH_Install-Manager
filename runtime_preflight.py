@@ -153,7 +153,7 @@ def check_runtime(user, target, stage, confirm=None):
     source_directory = os.path.realpath(home + "/RotorHazard")
     if os.path.commonpath([os.path.realpath(venv), source_directory]) == source_directory:
         raise ValueError("The venv points inside the RotorHazard source directory. Plan an explicit migration before replacing that directory.")
-    known = re.fullmatch(r"v?4\.[45]\.\d+(?:-(?:beta|rc)\.\d+)?", target) is not None
+    known = re.fullmatch(r"v?4\.[4-6]\.\d+(?:-(?:beta|rc)\.\d+)?", target) is not None
     if known and tuple(version[:2]) < (3, 10):
         raise ValueError("RotorHazard {} requires Python 3.10+, but {} runs {}.{}. Plan an explicit runtime/OS migration.".format(
             target, executable, version[0], version[1]))
