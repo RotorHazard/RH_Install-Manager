@@ -170,7 +170,7 @@ def locked_operation(function):
 
 
 def resolve_data(home, source=None, read_source=None):
-    """Read-only RH 4.4/4.5 precedence for the guarded standard working directory."""
+    """Read-only RH 4.4-4.6 precedence for the guarded standard working directory."""
     source = source or os.path.join(home, "RotorHazard")
     server = os.path.join(source, "src", "server")
     read_server = os.path.join(read_source, "src", "server") if read_source else server
