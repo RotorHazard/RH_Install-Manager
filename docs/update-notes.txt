@@ -8,6 +8,7 @@
 7a7.452.36
 1. RotorHazard 4.6.0-beta.1 release installation and update support added.
 2. Runtime check recognizes RotorHazard 4.6 targets.
+3. CI no longer runs tests on macOS, which RHIM does not target.
 
 7a6.452.36
 1. RotorHazard 4.5.2 (stable) release installation and update support added.
