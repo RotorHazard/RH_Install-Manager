@@ -5,6 +5,9 @@
         UPDATE NOTES:
         ^^^^^^^^^^^^
 
+7a7.452.36
+1. RotorHazard 4.6.0-beta.1 release installation and update support added.
+
 7a6.452.36
 1. RotorHazard 4.5.2 (stable) release installation and update support added.
 

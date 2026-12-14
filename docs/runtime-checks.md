@@ -1,10 +1,11 @@
 # RotorHazard runtime checks
 
 RHIM still supports Python 3.6 for its own bootstrap and menus. RotorHazard
-4.4 and 4.5 tags, including beta and rc tags, require Python 3.10 or newer.
+4.4, 4.5 and 4.6 tags, including beta and rc tags, require Python 3.10 or newer.
 This also applies when a known tag is selected as a custom source. See the
-upstream [4.4 setup instructions](https://github.com/RotorHazard/RotorHazard/blob/v4.4.0/doc/Software%20Setup.md#updating-an-existing-installation)
-and [4.5 setup instructions](https://github.com/RotorHazard/RotorHazard/blob/v4.5.0/doc/Software%20Setup.md#updating-an-existing-installation).
+upstream [4.4 setup instructions](https://github.com/RotorHazard/RotorHazard/blob/v4.4.0/doc/Software%20Setup.md#updating-an-existing-installation),
+[4.5 setup instructions](https://github.com/RotorHazard/RotorHazard/blob/v4.5.0/doc/Software%20Setup.md#updating-an-existing-installation)
+and [4.6 beta setup instructions](https://github.com/RotorHazard/RotorHazard/blob/v4.6.0-beta.1/doc/Software%20Setup.md#updating-an-existing-installation).
 
 Before either installation stage or an update, RHIM checks the actual runtime.
 Updates check the final source after the offer to switch to stable. NuclearHazard

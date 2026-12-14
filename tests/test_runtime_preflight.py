@@ -115,7 +115,7 @@ class RuntimeTests(RuntimeFixture):
         self.assertEqual(self.check()["python"], PYTHON)
 
     def test_known_release_and_beta_require_310(self):
-        for target in ("v4.4.0", "v4.5.0", "v4.5.0-beta.1", "4.4.1", "v4.4.0-rc.1"):
+        for target in ("v4.4.0", "v4.5.0", "v4.5.0-beta.1", "v4.6.0-beta.1", "4.4.1", "v4.4.0-rc.1"):
             for version in ([3, 9, 9], [3, 10, 0], [3, 13, 1]):
                 with self.subTest(target=target, version=version):
                     self.version = version
